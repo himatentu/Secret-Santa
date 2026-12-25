@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8ee">
+  <meta name="description" content="A little New Year surprise, made just for you.">
+  <title>A Little New Year Surprise ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient__shape ambient__shape--one"></span>
+    <span class="ambient__shape ambient__shape--two"></span>
+    <span class="ambient__shape ambient__shape--three"></span>
+    <div class="sky-decor sky-decor--left">✦ <span>♡</span> ✧</div>
+    <div class="sky-decor sky-decor--right">✧ <span>✦</span> ♡</div>
+  </div>
+
+  <main>
+    <section class="screen hero" id="welcome" aria-labelledby="welcome-title">
+      <div class="hero__content">
+        <p class="eyebrow"><span class="eyebrow__line"></span>Hello, beautiful soul! <span aria-hidden="true">♡</span><span class="eyebrow__line"></span></p>
+        <h1 id="welcome-title">Happy New Year <span>2027</span></h1>
+        <p class="hero__intro">A little surprise<br class="mobile-break"> is waiting for you...</p>
+        <p class="hero__copy">Someone secretly planned something special<br class="desktop-break"> to make your new year a little brighter.</p>
+        <div class="hero-gift" aria-hidden="true">
+          <span class="hero-gift__sparkle hero-gift__sparkle--one">✦</span>
+          <span class="hero-gift__sparkle hero-gift__sparkle--two">✧</span>
+          <span class="hero-gift__heart">♡</span>
+          <div class="hero-gift__box"><span></span></div>
+          <div class="hero-gift__lid"><i></i><b></b></div>
+          <span class="hero-gift__shadow"></span>
+        </div>
+        <button class="button button--primary" type="button" data-scroll="#note">
+          Let's unwrap the surprise <span aria-hidden="true">♡</span><span class="button__arrow" aria-hidden="true">↓</span>
+        </button>
+      </div>
+      <a class="scroll-cue" href="#note" aria-label="Scroll to the little note"><span></span> scroll for a little magic</a>
+    </section>
+
+    <section class="screen note-section" id="note" aria-labelledby="note-title">
+      <div class="section-heading">
+        <p class="eyebrow">A note, just for you <span aria-hidden="true">✦</span></p>
+        <h2 id="note-title">A little reminder...</h2>
+      </div>
+      <article class="note-card">
+        <span class="note-card__sticker note-card__sticker--top" aria-hidden="true">♡</span>
+        <span class="note-card__sticker note-card__sticker--bottom" aria-hidden="true">✧</span>
+        <p class="note-card__hello">Before the new year begins, here's a little reminder...</p>
+        <p class="note-card__message" id="typed-message" aria-live="polite"></p>
+        <span class="note-card__signoff">a little something to remember <span aria-hidden="true">♡</span></span>
+      </article>
+      <button class="button button--secondary" type="button" data-scroll="#gift">
+        What's the surprise? <span aria-hidden="true">♡</span>
+      </button>
+    </section>
+
+    <section class="screen gift-section" id="gift" aria-labelledby="gift-title">
+      <div class="section-heading">
+        <p class="eyebrow">Made with a little extra love <span aria-hidden="true">✦</span></p>
+        <h2 id="gift-title">Something special is inside</h2>
+        <p class="section-subtitle">Take a breath, make a wish, and open your little surprise.</p>
+      </div>
+      <div class="interactive-gift" id="interactive-gift">
+        <span class="gift-spark gift-spark--one" aria-hidden="true">✦</span>
+        <span class="gift-spark gift-spark--two" aria-hidden="true">♡</span>
+        <span class="gift-spark gift-spark--three" aria-hidden="true">✧</span>
+        <div class="gift-illustration" aria-hidden="true">
+          <div class="gift-illustration__box">
+            <span class="gift-illustration__ribbon"></span>
+            <span class="gift-illustration__heart">♡</span>
+          </div>
+          <div class="gift-illustration__lid">
+            <span class="gift-illustration__lid-ribbon"></span>
+            <span class="gift-illustration__bow gift-illustration__bow--left"></span>
+            <span class="gift-illustration__bow gift-illustration__bow--right"></span>
+            <span class="gift-illustration__bow-knot"></span>
+          </div>
+          <span class="gift-illustration__glow"></span>
+        </div>
+      </div>
+      <button class="button button--primary gift-open" id="open-gift" type="button" aria-controls="reveal" aria-expanded="false">
+        Open your gift <span aria-hidden="true">♡</span>
+      </button>
+      <p class="gift-hint" id="gift-hint">Tap to open it—or keep scrolling to reveal your surprise!</p>
+    </section>
+
+    <section class="screen reveal-section" id="reveal" aria-labelledby="reveal-title" hidden>
+      <div class="reveal-sparkles" aria-hidden="true">
+        <span>♡</span><span>✧</span><span>♡</span><span>✦</span>
+      </div>
+      <div class="reveal-content">
+        <p class="eyebrow">A little something for your adventures <span aria-hidden="true">♡</span></p>
+        <h2 id="reveal-title">TA-DAAA!<br><span>YOUR SURPRISE IS WAITING FOR YOU! 🎀</span></h2>
+        <article class="reveal-card">
+          <span class="reveal-card__float reveal-card__float--one" aria-hidden="true">♡</span>
+          <span class="reveal-card__float reveal-card__float--two" aria-hidden="true">✧</span>
+          <span class="reveal-card__float reveal-card__float--three" aria-hidden="true">♡</span>
+          <div class="reveal-card__copy">
+            <p class="reveal-card__lead">Your old phone pouch deserves a little retirement! 😂❤️</p>
+            <p>But wait... your gift isn't in my hands!</p>
+            <p>Here's a little clue to find your surprise...</p>
+            <div class="reveal-card__clue">
+              <span class="reveal-card__clue-icon" aria-hidden="true">🔍</span>
+              <p><strong>"Check where you usually keep your phone while you're sleeping..."</strong></p>
+            </div>
+            <p class="reveal-card__wish">Hehe! Go find your little surprise! 👀💗</p>
+            <p class="reveal-card__signature">Your Secret Santa 🎀</p>
+          </div>
+        </article>
+        <button class="button button--secondary" type="button" data-scroll="#wishes">
+          A wish for your year <span aria-hidden="true">↓</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="screen wishes-section" id="wishes" aria-labelledby="wishes-title">
+      <div class="wishes-fireworks" aria-hidden="true">
+        <span class="firework firework--one"></span>
+        <span class="firework firework--two"></span>
+        <span class="firework firework--three"></span>
+      </div>
+      <div class="wishes-card">
+        <span class="wishes-card__star wishes-card__star--one" aria-hidden="true">✦</span>
+        <span class="wishes-card__star wishes-card__star--two" aria-hidden="true">✧</span>
+        <p class="wishes-card__dear">Dear Friend,</p>
+        <h2 id="wishes-title">Here's to a year<br>as lovely as you are.</h2>
+        <p class="wishes-card__message">May 2027 bring you endless happiness, new opportunities, exciting adventures, wonderful friendships and beautiful memories.</p>
+        <p class="wishes-card__message">Keep smiling, keep believing in yourself and keep shining in everything you do.</p>
+        <p class="wishes-card__message wishes-card__message--last">You deserve a wonderful year ahead!</p>
+        <div class="wishes-card__rule"><span>✧</span><i></i><span>♡</span></div>
+        <p class="wishes-card__final">Happy New Year 2027! <span aria-hidden="true">♡</span></p>
+        <p class="wishes-card__signature">With love,<br>Your Secret Santa <span aria-hidden="true">🎀</span></p>
+      </div>
+      <button class="button button--secondary wishes-next" type="button" data-scroll="#guess">One last little thing... <span aria-hidden="true">↓</span></button>
+      <footer class="footer-note">A little bit of magic, made just for you <span aria-hidden="true">♡</span></footer>
+    </section>
+
+    <section class="screen guess-section" id="guess" aria-labelledby="guess-title">
+      <div class="guess-content">
+        <div class="section-heading">
+          <p class="eyebrow">One last little thing... <span aria-hidden="true">♡</span></p>
+          <h2 id="guess-title">The mystery isn't over yet</h2>
+        </div>
+        <article class="guess-card">
+          <p class="guess-card__intro">Now that you've opened your surprise, there's one mystery left!</p>
+          <h3>Guess my name! <span aria-hidden="true">👀</span></h3>
+          <p class="guess-card__subtitle">Who do you think your Secret Santa is?</p>
+          <form id="guess-form" class="guess-form">
+            <label for="guess-input">Your guess</label>
+            <div class="guess-form__controls">
+              <input id="guess-input" name="guess" type="text" maxlength="80" autocomplete="off" autocapitalize="words" enterkeyhint="go" placeholder="Your guess goes here..." required>
+              <button class="button button--primary" type="submit">Submit your guess <span aria-hidden="true">♡</span></button>
+            </div>
+            <p class="form-status" id="guess-status" role="status" aria-live="polite"></p>
+          </form>
+        </article>
+
+        <article class="whatsapp-card" id="whatsapp-message">
+          <p class="eyebrow">And one more thing! <span aria-hidden="true">💌</span></p>
+          <p class="whatsapp-card__message">I'd love to know how you felt about this little surprise!</p>
+          <p class="whatsapp-card__message">Tell me what you thought about the website, the gift and your New Year experience.</p>
+          <p class="whatsapp-card__message whatsapp-card__message--last">I'm genuinely waiting for your response!</p>
+          <button class="button button--whatsapp" id="whatsapp-button" type="button" aria-controls="whatsapp-draft" aria-expanded="false">
+            <span aria-hidden="true">●</span> Show WhatsApp message 💚
+          </button>
+          <p class="form-status" id="whatsapp-status" role="status" aria-live="polite"></p>
+          <pre class="whatsapp-draft" id="whatsapp-draft" aria-live="polite" hidden></pre>
+        </article>
+      </div>
+      <a class="guess-next" href="#farewell">A little goodbye <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <section class="screen farewell-section" id="farewell" aria-labelledby="farewell-title">
+      <div class="farewell-stars" aria-hidden="true">
+        <span>♡</span><span>✧</span><span>✦</span><span>♡</span><span>✧</span>
+      </div>
+      <div class="farewell-card">
+        <p class="eyebrow">Until the next surprise... <span aria-hidden="true">✨</span></p>
+        <h2 id="farewell-title">Keep smiling.<br>Keep shining.</h2>
+        <p class="farewell-card__message">Have an amazing 2027!</p>
+        <span class="farewell-card__rule" aria-hidden="true">✧ &nbsp; ♡ &nbsp; ✧</span>
+        <p class="farewell-card__signature">Your Secret Santa <span aria-hidden="true">🎀</span></p>
+      </div>
+      <a class="button button--secondary farewell-replay" href="#welcome">Back to the beginning <span aria-hidden="true">↺</span></a>
+    </section>
+  </main>
+</body>
+</html>
