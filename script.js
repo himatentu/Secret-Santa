@@ -142,13 +142,22 @@ guessForm.addEventListener("submit", (event) => {
 
   if (!guess) {
     guessStatus.textContent = "Please enter a name guess first.";
+    whatsappButton.disabled = true;
     guessInput.focus();
     return;
   }
 
-  guessStatus.textContent = correctGuesses.has(guess)
+  const isCorrect = correctGuesses.has(guess);
+  guessStatus.textContent = isCorrect
     ? "Correct guess! You figured it out! ♡"
     : "Wrong guess! Try another name. ♡";
+  whatsappButton.disabled = !isCorrect;
+
+  if (!isCorrect) {
+    whatsappStatus.textContent = "Send is unlocked only after your guess is correct.";
+  } else {
+    whatsappStatus.textContent = "";
+  }
 });
 
 guessInput.addEventListener("input", () => {
@@ -156,22 +165,22 @@ guessInput.addEventListener("input", () => {
   whatsappStatus.textContent = "";
   whatsappDraft.textContent = "";
   whatsappDraft.hidden = true;
-  whatsappButton.setAttribute("aria-expanded", "false");
+  whatsappButton.disabled = true;
 });
 
 whatsappButton.addEventListener("click", () => {
   const guess = normalizeGuess(guessInput.value);
 
-  if (!guess) {
-    whatsappStatus.textContent = "Add your guess above before opening your WhatsApp message.";
+  if (!guess || !correctGuesses.has(guess)) {
+    whatsappStatus.textContent = "Send is unlocked only after your guess is correct.";
+    whatsappButton.disabled = true;
     guessInput.focus();
     return;
   }
 
-  whatsappDraft.textContent = buildWhatsAppMessage(guessInput.value.trim());
-  whatsappDraft.hidden = false;
-  whatsappButton.setAttribute("aria-expanded", "true");
-  whatsappStatus.textContent = "Here's your message draft. Copy it into WhatsApp if you'd like to send it.";
+  const message = buildWhatsAppMessage(guessInput.value.trim());
+  const whatsappUrl = `https://wa.me/?text=${encodeURIComponent(message)}`;
+  window.open(whatsappUrl, "_blank", "noopener,noreferrer");
 });
 
 giftButton.addEventListener("click", openGift);

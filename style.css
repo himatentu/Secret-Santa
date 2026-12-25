@@ -544,6 +544,13 @@ h1, h2 { font-family: var(--serif); font-weight: 500; }
 .whatsapp-card__message--last { margin-bottom: 1.2rem; color: var(--plum); font-weight: 600; }
 .button--whatsapp { color: white; background: linear-gradient(105deg, #529c71, #397e5c); box-shadow: 0 10px 24px rgb(57 126 92 / 22%); }
 .button--whatsapp:hover { box-shadow: 0 13px 28px rgb(57 126 92 / 32%); }
+.button--whatsapp:disabled {
+  cursor: not-allowed;
+  opacity: .48;
+  filter: grayscale(.25);
+  box-shadow: none;
+  transform: none;
+}
 .whatsapp-card > .form-status { text-align: center; }
 .whatsapp-draft {
   margin: 1rem 0 0;
